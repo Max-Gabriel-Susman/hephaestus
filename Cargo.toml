@@ -4,3 +4,13 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+embassy-stm32 =  {
+    version = "0.6",
+    features = [
+        "stm32f446re",
+        "time-driver-any",
+        "memory-x",
+        "defmt",
+        "exti",
+        "rt"]
+        }
