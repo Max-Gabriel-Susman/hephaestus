@@ -14,3 +14,12 @@ embassy-stm32 =  {
         "exti",
         "rt"]
         }
+
+embassy-executor = {
+    version = "0.6",
+    features = [
+        "platform-cortex-m",
+        "executor-thread",
+        "defmt",
+    ]
+}
