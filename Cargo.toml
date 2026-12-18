@@ -23,3 +23,12 @@ embassy-executor = {
         "defmt",
     ]
 }
+
+embassy-time = {
+    version = "0.10",
+    features = [
+        "platform-cortex-m",
+        "executor-thread",
+        "defmt"
+    ]
+}
