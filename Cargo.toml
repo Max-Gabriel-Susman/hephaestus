@@ -32,3 +32,6 @@ embassy-time = {
         "defmt"
     ]
 }
+
+defmt = "1.0"
+defmt-rtt = "1.0"
