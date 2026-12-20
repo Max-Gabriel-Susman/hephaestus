@@ -35,3 +35,5 @@ embassy-time = {
 
 defmt = "1.0"
 defmt-rtt = "1.0"
+
+panic-probe = { version = "1.0", features = ["print-defmt"] }
